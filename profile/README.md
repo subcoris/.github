@@ -1,4 +1,4 @@
-[![Subcoris. Quality runs deeper.](assets/subcoris-banner.png)](https://subcoris.dev/)
+[![Subcoris. Quality runs deeper.](https://raw.githubusercontent.com/subcoris/.github/refs/heads/main/profile/assets/subcoris-banner.png)](https://subcoris.dev/)
 
 Subcoris is an open-source platform for software quality, starting with .NET. It helps developers check how their software behaves, follow failures back to the evidence, and carry what they learn into the next change.
 
